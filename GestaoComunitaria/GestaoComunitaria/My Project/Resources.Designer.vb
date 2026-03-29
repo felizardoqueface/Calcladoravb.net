@@ -1,0 +1,28 @@
+Option Strict On
+Option Explicit On
+Namespace My.Resources
+    <Global.System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "4.0.0.0"),
+     Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),
+     Global.System.Runtime.CompilerServices.CompilerGeneratedAttribute(),
+     Microsoft.VisualBasic.HideModuleNameAttribute()>
+    Friend Module Resources
+        Private resourceMan As Global.System.Resources.ResourceManager
+        Private resourceCulture As Global.System.Globalization.CultureInfo
+        Friend ReadOnly Property ResourceManager() As Global.System.Resources.ResourceManager
+            Get
+                If Object.ReferenceEquals(resourceMan, Nothing) Then
+                    resourceMan = New Global.System.Resources.ResourceManager("GestaoComunitaria.Resources", GetType(Resources).Assembly)
+                End If
+                Return resourceMan
+            End Get
+        End Property
+        Friend Property Culture() As Global.System.Globalization.CultureInfo
+            Get
+                Return resourceCulture
+            End Get
+            Set
+                resourceCulture = value
+            End Set
+        End Property
+    End Module
+End Namespace
